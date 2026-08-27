@@ -1,4 +1,4 @@
 interface:
-  display_name: "网文论坛"
+  display_name: "网文社区"
   short_description: "检索、采集并综合分析 NGA 与龙空的网络小说讨论"
   default_prompt: "使用 $active-novel-forums 搜集 NGA 与龙空的近期网文讨论，并用中文给出带来源的综合分析。"
