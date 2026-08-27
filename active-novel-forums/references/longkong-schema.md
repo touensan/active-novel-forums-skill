@@ -1,32 +1,32 @@
-# Data schema
+# 龙空采集数据格式
 
-All Longkong timestamps are converted from milliseconds to ISO 8601 UTC where available. Every record includes a canonical `url`.
+龙空毫秒时间戳会尽可能转换为 ISO-8601 UTC 时间。每条记录都包含规范化 `url`。
 
-## Forum thread-index record
+## 版面主题索引
 
-- `record_type`: `thread_index`
-- `tid`, `fid`, `title`, `author`, `author_id`
-- `posted_at`, `last_post_at`, `replies`, `views`, `tags`, `status`
-- `url`, `forum_page`, `collected_at`
+- `record_type`：固定为 `thread_index`
+- `tid`、`fid`、`title`、`author`、`author_id`
+- `posted_at`、`last_post_at`、`replies`、`views`、`tags`、`status`
+- `url`、`forum_page`、`collected_at`
 
-## Thread result
+## 单个主题结果
 
-- `thread`: thread metadata, including title, forum, reply/view counts and URL
-- `posts`: ordered objects with `pid`, `floor`, `author`, `author_id`, `posted_at`, `edited_at`, `text`, `rating_total`, and `ratings`
-- `page`, `collected_at`
+- `thread`：主题元数据，包括标题、版面、回复数、浏览数和 URL
+- `posts`：按顺序排列的楼层对象，包含 `pid`、`floor`、`author`、`author_id`、`posted_at`、`edited_at`、`text`、`rating_total` 和 `ratings`
+- `page`、`collected_at`
 
-## Thread-post JSONL record
+## JSONL 楼层记录
 
-- `record_type`: `post`
-- `tid`, `thread_title`, `thread_url`, `page`
-- post fields listed above
+- `record_type`：固定为 `post`
+- `tid`、`thread_title`、`thread_url`、`page`
+- 上述楼层字段
 - `collected_at`
 
-The `text` field is flattened from Longkong's structured editor JSON. Links are preserved inline as `label (URL)` where possible.
+`text` 字段由龙空结构化编辑器 JSON 展平得到。链接会尽可能保存为 `标题 (URL)`。
 
-## Evidence guidance
+## 证据判断
 
-- `views` measures exposure, not approval; `replies` measures discussion, which can be positive or negative.
-- Inspect ratings and replies before calling a work well-regarded.
-- A single recommendation post is anecdotal. Prefer independent threads or clearly agreeing replies.
-- Verify word counts and completion status outside Longkong because forum posts can be stale.
+- `views` 代表曝光，不代表认可；`replies` 代表讨论，可能是正面或负面。
+- 将作品判断为广受好评前，先阅读评分和回复。
+- 单个推书帖只能视为个例，优先寻找相互独立的主题或明确表示赞同的回复。
+- 论坛信息可能过时，字数和完本状态应在龙空以外通过官方来源核实。

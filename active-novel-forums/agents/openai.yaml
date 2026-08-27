@@ -1,4 +1,4 @@
 interface:
-  display_name: "Active Novel Forums"
-  short_description: "Search and analyze NGA and Longkong web-fiction forums"
-  default_prompt: "Use $active-novel-forums to research recent web-fiction discussions across NGA and Longkong with source-backed evidence."
+  display_name: "活跃小说论坛"
+  short_description: "检索、采集并综合分析 NGA 与龙空的网络小说讨论"
+  default_prompt: "使用 $active-novel-forums 搜集 NGA 与龙空的近期网文讨论，并用中文给出带来源的综合分析。"
