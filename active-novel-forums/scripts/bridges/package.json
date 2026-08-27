@@ -1,0 +1,10 @@
+{
+  "name": "active-novel-forums-bridges",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local authenticated browser bridges for the active-novel-forums skill",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}

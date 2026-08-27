@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+*.env
+node_modules/
+profile/
+*-profile/
+session-storage.json
+Cookies
+Cookies-journal
+data/
+*.jsonl
+*.log
+.DS_Store

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Active Novel Forums"
+  short_description: "Search and analyze NGA and Longkong web-fiction forums"
+  default_prompt: "Use $active-novel-forums to research recent web-fiction discussions across NGA and Longkong with source-backed evidence."
