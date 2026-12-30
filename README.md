@@ -28,3 +28,12 @@ cp -R active-novel-forums-skill/active-novel-forums ~/.codex/skills/
 - 采集任务默认小范围、带延迟且可续传；遇到验证码或访问控制错误时停止。
 
 这是非官方社区工具。请使用自己的账户，遵守论坛规则和访问频率限制；引用用户发言时保持简短，并附上原帖链接。
+
+问题反馈：[wsygxb@qq.com](mailto:wsygxb@qq.com)
+
+<details>
+<summary>微信</summary>
+
+<img src="docs/contact/wechat-feedback.jpg" width="240" alt="微信二维码">
+
+</details>
