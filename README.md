@@ -1,7 +1,5 @@
 # 网文社区 Skill
 
-**[夸克网盘离线下载](https://pan.quark.cn/s/3deb32b9e2a8)**　下载源码 ZIP 后解压，保留完整目录结构。 文件夹内附版本和 SHA-256 校验值。
-
 用于从两个活跃中文网文社区搜集讨论证据并进行综合分析的 Codex Skill：
 
 - NGA 漩涡书院：搜索主题、采集主楼与回复、断点续采，以及带严格确认流程的新主题发布。
@@ -19,6 +17,8 @@
 git clone https://github.com/touensan/active-novel-forums-skill.git
 cp -R active-novel-forums-skill/active-novel-forums ~/.codex/skills/
 ```
+
+如果在中国大陆访问 GitHub 时下载缓慢或连接不稳定，可改用[夸克网盘备用下载](https://pan.quark.cn/s/3deb32b9e2a8)。解压到对应目录后，跳过 `git clone` 这一步。
 
 采集器依赖本地登录浏览器桥接。Playwright 安装、令牌文件、本地登录和故障排查见 [`active-novel-forums/references/runtime.md`](active-novel-forums/references/runtime.md)。
 
